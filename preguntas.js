@@ -193,7 +193,7 @@ if (reversed == null) { reversed = false; }
 		/*
 		Carga la URL en una ventana nueva del navegador.
 		*/
-		window.open('login.html', '_self');
+		window.open('index.html', '_self');
 		});
 	}
 
@@ -203,7 +203,7 @@ if (reversed == null) { reversed = false; }
 	// botones
 	this.btnSalir = new lib.salir();
 	this.btnSalir.name = "btnSalir";
-	this.btnSalir.setTransform(927.2,551.4,1,1,0,0,0,31.2,31.4);
+	this.btnSalir.setTransform(953.2,609.4,1,1,0,0,0,31.2,31.4);
 
 	this.timeline.addTween(cjs.Tween.get(this.btnSalir).wait(1));
 
@@ -213,55 +213,55 @@ if (reversed == null) { reversed = false; }
 	this.txt_amount.lineHeight = 51;
 	this.txt_amount.lineWidth = 315;
 	this.txt_amount.parent = this;
-	this.txt_amount.setTransform(784.55,179.95,0.3527,1.0003);
+	this.txt_amount.setTransform(722.35,189.2,0.7476,1.1359);
 
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f("#FFFFFF").s().p("AgMCYIAAkvIAZAAIAAEvg");
-	this.shape.setTransform(392.4,204.95);
+	this.shape.graphics.f("#FFFFFF").s().p("AgXCYIAAkvIAvAAIAAEvg");
+	this.shape.setTransform(462.675,204.95);
 
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#FFFFFF").s().p("AgeBgQgIgTABgeQAAgYADgPQAEgPAHgIQAHgJAKgEQAJgEALgBIAAgCQAAgSgFgHQgFgHgKAAQgFAAgHAHIgKAJIgDAAIAAg1IANgHQAJgEAJAAQAUAAAJATQAKASgBAnIAACVIgYAAIAAgXIgFAKIgGAJQgDAFgDACQgEADgFAAQgKAAgIgUgAADAKIgIAFQgDADgCAGQgDAHAAAKIABALIACAIQABAEADACQACACAEAAQAEAAAEgEQADgFADgHIAAgtIgLADg");
-	this.shape_1.setTransform(385.05,209.175);
+	this.shape_1.graphics.f("#FFFFFF").s().p("Ag7BgQgOgTAAgeQAAgYAHgPQAIgPANgIQANgJAUgEQASgEAVgBIAAgCQAAgSgKgHQgKgHgTAAQgLAAgOAHIgTAJIgEAAIAAg1IAZgHQAQgEARAAQAoAAASATQASASAAAnIAACVIgvAAIAAgXIgKAKQgFAGgFADQgHAFgHACQgHADgJAAQgVAAgPgUgAAGAKIgQAFQgHADgEAGQgEAHAAAKIABALQABAEADAEQADAEAEACQAFACAIAAQAHAAAHgEQAHgFAGgHIAAgtIgVADg");
+	this.shape_1.setTransform(448.575,209.175);
 
 	this.shape_2 = new cjs.Shape();
-	this.shape_2.graphics.f("#FFFFFF").s().p("AgKB+QgIgQAAgoIAAhmIgKAAIAAgwIAKAAIAAg+IAYAAIAAA+IAXAAIAAAwIgXAAIAABNIAAAUIABAQQABAGACAEQADAEAFAAIAFgCIAEgEIACAAIAAAwQgEADgFABQgEACgGAAQgOAAgGgRg");
-	this.shape_2.setTransform(377.4,206.275);
+	this.shape_2.graphics.f("#FFFFFF").s().p("AgWB+QgNgQAAgoIAAhmIgUAAIAAgwIAUAAIAAg+IAuAAIAAA+IAtAAIAAAwIgtAAIAABNIABAUQAAAJACAHQACAGAEAEQAFAEAJAAIAKgCIAIgEIAEAAIAAAwQgIADgIABQgJACgMAAQgbAAgOgRg");
+	this.shape_2.setTransform(433.875,206.275);
 
 	this.shape_3 = new cjs.Shape();
-	this.shape_3.graphics.f("#FFFFFF").s().p("AgeBVQgLgfAAg2QAAg1ALggQALgfATABQAUgBAMAfQALAggBA1QAAA2gLAfQgLAggUAAQgTAAgLgggAgFhAQgDADgDAIQgCAIgBANIgBAhIABAeQAAANADAJQACAHADAEQADADADAAQADAAADgDQADgDADgIIADgUIABggIgBggIgDgVQgDgIgDgDQgDgDgDgBQgCAAgDADg");
-	this.shape_3.setTransform(369.35,209.2);
+	this.shape_3.graphics.f("#FFFFFF").s().p("Ag6BVQgWgfAAg2QAAg1AWggQAVgfAlABQAngBAVAfQAVAgAAA1QAAA2gVAfQgWAggmAAQgmAAgUgggAgLhAQgGADgFAIQgDAIgDANQgDANAAAUQAAARACANQACANAFAJQAFAHAFAEQAGADAHAAQAGAAAGgDQAFgDAFgIQAEgIADgMQACgMAAgUQAAgTgCgNQgCgNgFgIQgEgIgGgDQgGgDgHgBQgFAAgGADg");
+	this.shape_3.setTransform(418.5,209.2);
 
 	this.shape_4 = new cjs.Shape();
-	this.shape_4.graphics.f("#FFFFFF").s().p("AgMCRIAAjpIggAAIAAg4IBZAAIAAA4IggAAIAADpg");
-	this.shape_4.setTransform(359.725,205.6);
+	this.shape_4.graphics.f("#FFFFFF").s().p("AgYCRIAAjpIg9AAIAAg4ICrAAIAAA4Ig9AAIAADpg");
+	this.shape_4.setTransform(400.05,205.6);
 
 	this.shape_5 = new cjs.Shape();
-	this.shape_5.graphics.f("#FFFFFF").s().p("AgcBWQgMgdAAg3QAAg2AMggQALgfAUAAQATAAAKAbQAJAbAAAyIAAAZIg4AAQAAAZAHAOQAGAOAMAAQAHgBAIgHQAHgJAEgJIAEAAIAAA4QgJAKgHAFQgIAEgJAAQgWAAgNgegAgKg8QgFAKAAAXIAfAAQAAgWgDgLQgFgMgHAAQgGAAgFAMg");
-	this.shape_5.setTransform(345.4,209.15);
+	this.shape_5.graphics.f("#FFFFFF").s().p("Ag1BWQgYgdAAg3QAAg2AWggQAXgfAmAAQAkAAASAbQASAbAAAyIAAAZIhrAAQABAZAMAOQAMAOAXAAQAPgBAOgHQAOgJAIgJIAGAAIAAA4QgQAKgPAFQgOAEgRAAQgsAAgXgegAgTg8QgJAKgBAXIA8AAQAAgWgHgLQgHgMgPAAQgNAAgIAMg");
+	this.shape_5.setTransform(372.725,209.15);
 
 	this.shape_6 = new cjs.Shape();
-	this.shape_6.graphics.f("#FFFFFF").s().p("AgQDAQgFgCgDgCIAAgyIADAAIAEADIAGACQAGAAADgNQACgMAAgbIAAiXIgOAAIAAgwIAnAAIAADfQgBAlgHAVQgJAUgLAAQgHAAgGgBgAgBiLIAAg1IAaAAIAAA1g");
-	this.shape_6.setTransform(337.1,209.075);
+	this.shape_6.graphics.f("#FFFFFF").s().p("AgfDAQgKgCgFgCIAAgyIADAAIAKADIAKACQAOAAAEgNQAFgMAAgbIAAiXIgbAAIAAgwIBKAAIAADfQAAAlgQAVQgPAUgXAAQgNAAgLgBgAgCiLIAAg1IAxAAIAAA1g");
+	this.shape_6.setTransform(356.8,209.075);
 
 	this.shape_7 = new cjs.Shape();
-	this.shape_7.graphics.f("#FFFFFF").s().p("AgeBgQgIgTAAgeQAAgYAEgPQAEgPAHgIQAHgJAKgEQAJgEALgBIAAgCQAAgSgFgHQgFgHgKAAQgFAAgHAHIgLAJIgCAAIAAg1QAEgDAJgEQAJgEAJAAQAUAAAKATQAJASgBAnIAACVIgYAAIAAgXIgFAKIgGAJQgDAFgDACQgEADgFAAQgLAAgHgUgAADAKIgIAFQgDADgDAGQgCAHAAAKIABALIACAIQABAEADACQACACAEAAQADAAAFgEQADgFADgHIAAgtIgLADg");
-	this.shape_7.setTransform(330.05,209.175);
+	this.shape_7.graphics.f("#FFFFFF").s().p("Ag7BgQgOgTAAgeQAAgYAHgPQAIgPANgIQANgJAUgEQASgEAVgBIAAgCQAAgSgKgHQgKgHgTAAQgLAAgOAHIgTAJIgEAAIAAg1IAZgHQAQgEARAAQAoAAASATQASASAAAnIAACVIgvAAIAAgXIgKAKQgFAGgFADQgHAFgHACQgHADgJAAQgVAAgPgUgAAGAKIgQAFQgHADgEAGQgEAHAAAKIABALQABAEADAEQADAEAEACQAFACAIAAQAHAAAHgEQAHgFAGgHIAAgtIgVADg");
+	this.shape_7.setTransform(343.375,209.175);
 
 	this.shape_8 = new cjs.Shape();
-	this.shape_8.graphics.f("#FFFFFF").s().p("AgLB+QgHgQAAgoIAAhmIgKAAIAAgwIAKAAIAAg+IAYAAIAAA+IAXAAIAAAwIgXAAIAABNIAAAUIABAQQABAGADAEQACAEAFAAIAFgCIAEgEIACAAIAAAwQgEADgFABQgEACgGAAQgNAAgIgRg");
-	this.shape_8.setTransform(322.4,206.275);
+	this.shape_8.graphics.f("#FFFFFF").s().p("AgWB+QgNgQAAgoIAAhmIgUAAIAAgwIAUAAIAAg+IAuAAIAAA+IAtAAIAAAwIgtAAIAABNIABAUQAAAJACAHQACAGAEAEQAFAEAJAAIAKgCIAIgEIAEAAIAAAwQgIADgIABQgJACgMAAQgbAAgOgRg");
+	this.shape_8.setTransform(328.725,206.275);
 
 	this.shape_9 = new cjs.Shape();
-	this.shape_9.graphics.f("#FFFFFF").s().p("AAOBxIAAhtIgBgZIgBgUQgCgHgCgEQgDgDgEAAQgDAAgDADQgEADgEAHIAACbIgZAAIAAjbIAZAAIAAAZQAGgPAHgIQAFgIAHAAQANAAAHAVQAHAVAAApIAACOg");
-	this.shape_9.setTransform(314.2,208.875);
+	this.shape_9.graphics.f("#FFFFFF").s().p("AAbBxIAAhtIgBgZQgBgOgCgGQgDgHgFgEQgFgDgJAAQgGAAgGADQgHADgIAHIAACbIgvAAIAAjbIAvAAIAAAZQANgPALgIQALgIAOAAQAYAAAOAVQANAVAAApIAACOg");
+	this.shape_9.setTransform(313.025,208.875);
 
 	this.shape_10 = new cjs.Shape();
-	this.shape_10.graphics.f("#FFFFFF").s().p("AgfBcQgHgVAAgpIAAiOIAZAAIAABtIABAbQgBALACAHQACAHACAEQACADAFAAQADAAADgDQAEgEAEgGIAAibIAZAAIAADbIgZAAIAAgYQgHAOgFAIQgFAIgIAAQgNAAgHgVg");
-	this.shape_10.setTransform(304.1,209.475);
+	this.shape_10.graphics.f("#FFFFFF").s().p("Ag8BcQgOgVAAgpIAAiOIAwAAIAABtIABAbQABALADAHQACAHAFAEQAFADAJAAQAFAAAIgDQAHgEAHgGIAAibIAwAAIAADbIgwAAIAAgYQgOAOgKAIQgKAIgPAAQgZAAgNgVg");
+	this.shape_10.setTransform(293.65,209.475);
 
 	this.shape_11 = new cjs.Shape();
-	this.shape_11.graphics.f("#FFFFFF").s().p("AgpCRIAAkhIAqAAQAKAAAHAEQAHAFAFAKQAGALADASQADASAAAZQAAAUgCASQgCATgFAMQgGARgHAJQgIAJgLAAIgQAAIAABegAgPgDIAIAAQAHAAADgDQAEgCADgHQADgGABgIIABgWQAAgMgCgJQgDgJgDgEQgEgEgDAAIgKgBIgFAAg");
-	this.shape_11.setTransform(294.275,205.6);
+	this.shape_11.graphics.f("#FFFFFF").s().p("AhQCRIAAkhIBTAAQASAAANAEQANAFAKAKQAMALAGASQAGASAAAZQAAAUgEASQgFATgJAMQgMARgOAJQgOAJgWAAIgfAAIAABegAgegDIAPAAQANAAAHgDQAJgCAGgHQAEgGACgIQADgJAAgNQAAgMgFgJQgFgJgFgEQgIgEgHAAIgUgBIgJAAg");
+	this.shape_11.setTransform(274.95,205.6);
 
 	this.btn_play = new lib.btn_play();
 	this.btn_play.name = "btn_play";
@@ -272,7 +272,7 @@ if (reversed == null) { reversed = false; }
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.mc_over, new cjs.Rectangle(288.1,178,670.5,404.79999999999995), null);
+}).prototype = getMCSymbolPrototype(lib.mc_over, new cjs.Rectangle(263,178,721.6,462.79999999999995), null);
 
 
 (lib.mc_menu = function(mode,startPosition,loop,reversed) {
@@ -399,35 +399,65 @@ if (reversed == null) { reversed = false; }
 		if(this.totalFrames == 1) {
 			this.isSingleFrame = true;
 		}
-		/* Se crear un arreglo llamado data que alberga 5 objetos que representan a las preguntas */
+		/* Se crear un arreglo llamado data que alberga 10 objetos que representan a las preguntas */
 		var data = [ 
-		  {question_text: "¿Qué significa HTML?" ,
-		   answer:"0" , answers: ["Lenguaje de marcado" ,
-		                          "Lenguaje de base de datos",
-		                          "Sistema operativo"] } ,
+		  {question_text: "HTML se usa para…" ,
+		   answer:"1" , answers: ["Dar estilo",
+		                          "Estructurar contenido",
+		                          "Programar lógica"] } ,
 		
-		  {question_text: "¿Para qué sirve CSS?" ,
-		   answer:"1" , answers: ["Programar lógica" ,
-		                          "Dar estilo",
-		                          "Crear bases de datos"]
+		  {question_text: "CSS sirve para…" ,
+		   answer:"2" , answers: ["Guardar datos",
+		                          "Crear estructura",
+		                          "Dar formato y estilo"]
 		  } , 
 					 
-		  {question_text: "¿Qué es una API?" ,
-		   answer:"0" , answers: ["Interfaz entre sistemas" ,
-		                          "Un navegador",
-		                          "Un antivirus"]
+		  {question_text: "API permite…" ,
+		   answer:"2" , answers: ["Navegar por internet",
+		                          "Editar imágenes",
+		                          "Comunicar sistemas"]
 		  },
 		
-		  {question_text: "¿Qué lenguaje corre en el navegador?" ,
-		   answer:"2" , answers: ["PHP" ,
-		                          "Python",
-		                          "JavaScript"]
+		  {question_text: "JavaScript se ejecuta en…" ,
+		   answer:"1" , answers: ["Servidor únicamente",
+		                          "Navegador",
+		                          "Base de datos"]
 		  },
 		
-		  {question_text: "¿Para qué sirve SQL?" ,
-		   answer:"1" , answers: ["Diseñar pantallas" ,
-		                          "Gestionar datos",
-		                          "Editar videos"]
+		  {question_text: "SQL se usa para…" ,
+		   answer:"2" , answers: ["Diseñar pantallas",
+		                          "Crear animaciones",
+		                          "Gestionar datos"]
+		  },
+		
+		  {question_text: "Etiqueta para enlace?" ,
+		   answer:"1" , answers: ["<link>",
+		                          "<a>",
+		                          "<button>"]
+		  },
+		
+		  {question_text: "Propiedad CSS para color de fondo?" ,
+		   answer:"2" , answers: ["color",
+		                          "font-size",
+		                          "background-color"]
+		  },
+		
+		  {question_text: "Git commit sirve para…" ,
+		   answer:"1" , answers: ["Subir archivos al servidor",
+		                          "Guardar cambios locales",
+		                          "Eliminar proyecto"]
+		  },
+		
+		  {question_text: "Etiqueta HTML para párrafo?" ,
+		   answer:"2" , answers: ["<div>",
+		                          "<span>",
+		                          "<p>"]
+		  },
+		
+		  {question_text: "JSON se usa para…" ,
+		   answer:"1" , answers: ["Editar videos",
+		                          "Intercambiar datos",
+		                          "Diseñar páginas"]
 		  }
 		];
 		
@@ -437,6 +467,7 @@ if (reversed == null) { reversed = false; }
 		var score = 0;
 					 
 		loadQuestion.bind(this)();
+		
 		/*Carga la pregunta actual almacenada en currentDataQuestion */
 		function loadQuestion() {
 			this.question.gotoAndPlay("appear");
@@ -605,7 +636,7 @@ lib.properties = {
 	color: "#323232",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/preguntas_atlas_1.png", id:"preguntas_atlas_1"}
+		{src:"images/preguntas_atlas_1.png?1768112479265", id:"preguntas_atlas_1"}
 	],
 	preloads: []
 };

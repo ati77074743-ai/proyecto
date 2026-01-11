@@ -27,77 +27,77 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_26 = function() {
+(lib.CachedBmp_22 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_25 = function() {
+(lib.CachedBmp_21 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_24 = function() {
+(lib.CachedBmp_20 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_23 = function() {
+(lib.CachedBmp_19 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_22 = function() {
+(lib.CachedBmp_18 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_21 = function() {
+(lib.CachedBmp_17 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_20 = function() {
-	this.initialize(img.CachedBmp_20);
+(lib.CachedBmp_16 = function() {
+	this.initialize(img.CachedBmp_16);
 }).prototype = p = new cjs.Bitmap();
 p.nominalBounds = new cjs.Rectangle(0,0,2158,181);
 
 
-(lib.CachedBmp_19 = function() {
+(lib.CachedBmp_15 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_18 = function() {
+(lib.CachedBmp_14 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_17 = function() {
+(lib.CachedBmp_13 = function() {
 	this.initialize(ss["inicio_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_16 = function() {
-	this.initialize(img.CachedBmp_16);
+(lib.CachedBmp_12 = function() {
+	this.initialize(img.CachedBmp_12);
 }).prototype = p = new cjs.Bitmap();
 p.nominalBounds = new cjs.Rectangle(0,0,2160,175);
 
@@ -127,7 +127,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_26();
+	this.instance = new lib.CachedBmp_22();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -150,7 +150,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_25();
+	this.instance = new lib.CachedBmp_21();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -173,7 +173,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_24();
+	this.instance = new lib.CachedBmp_20();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -196,7 +196,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_23();
+	this.instance = new lib.CachedBmp_19();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -219,7 +219,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_22();
+	this.instance = new lib.CachedBmp_18();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -242,7 +242,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_21();
+	this.instance = new lib.CachedBmp_17();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -317,10 +317,10 @@ if (reversed == null) { reversed = false; }
 	this.reto.setTransform(947.1,79.9,1,1,0,0,0,30.1,20.3);
 	new cjs.ButtonHelper(this.reto, 0, 1, 1);
 
-	this.instance = new lib.CachedBmp_17();
+	this.instance = new lib.CachedBmp_13();
 	this.instance.setTransform(75.05,255.5,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_16();
+	this.instance_1 = new lib.CachedBmp_12();
 	this.instance_1.setTransform(-0.45,59.1,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance},{t:this.reto}]}).wait(1));
@@ -351,19 +351,19 @@ if (reversed == null) { reversed = false; }
 	this.inicio.setTransform(155.5,79.9,1,1,0,0,0,37.6,20.3);
 	new cjs.ButtonHelper(this.inicio, 0, 1, 1);
 
-	this.instance_2 = new lib.CachedBmp_20();
+	this.instance_2 = new lib.CachedBmp_16();
 	this.instance_2.setTransform(1.4,43.4,0.5,0.5);
 
 	this.instance_3 = new lib.ghrrrrrrrrrrrr();
 	this.instance_3.setTransform(575,224,0.5699,0.5852);
 
-	this.instance_4 = new lib.CachedBmp_19();
+	this.instance_4 = new lib.CachedBmp_15();
 	this.instance_4.setTransform(55.2,231.7,0.5,0.5);
 
 	this.instance_5 = new lib.Pngtreefingerprintgatewaytocyberprotection_16823166();
 	this.instance_5.setTransform(0,0,0.216,0.256);
 
-	this.instance_6 = new lib.CachedBmp_18();
+	this.instance_6 = new lib.CachedBmp_14();
 	this.instance_6.setTransform(-0.45,43.45,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.inicio},{t:this.Nosotros},{t:this.Servicios},{t:this.Noticias},{t:this.Contacto}]}).wait(1));
@@ -381,8 +381,8 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/CachedBmp_20.png", id:"CachedBmp_20"},
 		{src:"images/CachedBmp_16.png", id:"CachedBmp_16"},
+		{src:"images/CachedBmp_12.png", id:"CachedBmp_12"},
 		{src:"images/Pngtreefingerprintgatewaytocyberprotection_16823166.jpg", id:"Pngtreefingerprintgatewaytocyberprotection_16823166"},
 		{src:"images/inicio_atlas_1.png", id:"inicio_atlas_1"}
 	],

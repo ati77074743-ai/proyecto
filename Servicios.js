@@ -28,70 +28,70 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_46 = function() {
+(lib.CachedBmp_32 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_45 = function() {
+(lib.CachedBmp_31 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_44 = function() {
+(lib.CachedBmp_30 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_43 = function() {
+(lib.CachedBmp_29 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_42 = function() {
+(lib.CachedBmp_28 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_41 = function() {
+(lib.CachedBmp_27 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_40 = function() {
+(lib.CachedBmp_26 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_39 = function() {
+(lib.CachedBmp_25 = function() {
 	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_38 = function() {
-	this.initialize(img.CachedBmp_38);
+(lib.CachedBmp_24 = function() {
+	this.initialize(img.CachedBmp_24);
 }).prototype = p = new cjs.Bitmap();
 p.nominalBounds = new cjs.Rectangle(0,0,2158,181);
 
 
-(lib.CachedBmp_37 = function() {
-	this.initialize(img.CachedBmp_37);
+(lib.CachedBmp_23 = function() {
+	this.initialize(img.CachedBmp_23);
 }).prototype = p = new cjs.Bitmap();
 p.nominalBounds = new cjs.Rectangle(0,0,2160,175);
 
@@ -142,7 +142,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_46();
+	this.instance = new lib.CachedBmp_32();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -165,7 +165,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_45();
+	this.instance = new lib.CachedBmp_31();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -188,7 +188,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_44();
+	this.instance = new lib.CachedBmp_30();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -211,7 +211,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_43();
+	this.instance = new lib.CachedBmp_29();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -234,7 +234,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_42();
+	this.instance = new lib.CachedBmp_28();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -257,7 +257,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Capa_1
-	this.instance = new lib.CachedBmp_41();
+	this.instance = new lib.CachedBmp_27();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -359,7 +359,7 @@ if (reversed == null) { reversed = false; }
 	this.instance_2 = new lib.txo3601();
 	this.instance_2.setTransform(825,197,0.1062,0.1252);
 
-	this.instance_3 = new lib.CachedBmp_40();
+	this.instance_3 = new lib.CachedBmp_26();
 	this.instance_3.setTransform(66.25,190.5,0.5,0.5);
 
 	this.text_3 = new cjs.Text("1. Desarrollo Web\n\nCreación de sitios modernos, responsivos y optimizados para cualquier dispositivo. Incluye landing pages, tiendas virtuales y plataformas personalizadas.", "bold 15px 'Georgia'", "#FFFFFF");
@@ -368,7 +368,7 @@ if (reversed == null) { reversed = false; }
 	this.text_3.parent = this;
 	this.text_3.setTransform(80.05,198.9,0.9093,1);
 
-	this.instance_4 = new lib.CachedBmp_39();
+	this.instance_4 = new lib.CachedBmp_25();
 	this.instance_4.setTransform(66.2,183.5,0.5,0.5);
 
 	this.Contacto = new lib.Contacto();
@@ -396,10 +396,10 @@ if (reversed == null) { reversed = false; }
 	this.inicio.setTransform(154.75,79.9,1,1,0,0,0,37.6,20.3);
 	new cjs.ButtonHelper(this.inicio, 0, 1, 1);
 
-	this.instance_5 = new lib.CachedBmp_38();
+	this.instance_5 = new lib.CachedBmp_24();
 	this.instance_5.setTransform(0.65,43.4,0.5,0.5);
 
-	this.instance_6 = new lib.CachedBmp_37();
+	this.instance_6 = new lib.CachedBmp_23();
 	this.instance_6.setTransform(-0.45,59.1,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.inicio},{t:this.Nosotros},{t:this.Servicios},{t:this.Noticias},{t:this.Contacto},{t:this.instance_4},{t:this.text_3},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance},{t:this.text_2},{t:this.text_1},{t:this.text},{t:this.reto}]}).wait(1));
@@ -434,8 +434,8 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/CachedBmp_38.png", id:"CachedBmp_38"},
-		{src:"images/CachedBmp_37.png", id:"CachedBmp_37"},
+		{src:"images/CachedBmp_24.png", id:"CachedBmp_24"},
+		{src:"images/CachedBmp_23.png", id:"CachedBmp_23"},
 		{src:"images/Pngtreefingerprintgatewaytocyberprotection_16823166.jpg", id:"Pngtreefingerprintgatewaytocyberprotection_16823166"},
 		{src:"images/Servicios_atlas_1.png", id:"Servicios_atlas_1"},
 		{src:"images/Servicios_atlas_2.png", id:"Servicios_atlas_2"}
